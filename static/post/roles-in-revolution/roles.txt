@@ -1,0 +1,72 @@
+Choose your role!
+
+Roles:
+
+- Fighter
+- Gardener/Farmer
+- Medic
+- Mechanic
+- Host/Nurse
+- Driver
+- Organizer
+- Cook
+- Hacker
+- Mechanic
+- Intelligence
+- Public Figure/Writer/Artist
+
+Broken down by category:
+
+- Primary (producing raw materials, taking from or working with nature)
+  - Gardener/Farmer
+  - Other industries: mining, fishing, lumber, renewable electrical
+  - Focus: less on roles, more on changing our relationship with nature
+- Secondary (manufacturing)
+  - Mechanic
+  - Other things: factories, crafts (cottage industry)
+- Tertiary (transporting and distributing resources)
+  - Driver
+  - Host/Nurse
+  - Cook
+- Quaternary (knowledge, information, optimization)
+  - Organizer
+  - Hacker
+  - Intelligence
+
+But importantly, none of these really fit into the primary-secondary-tertiary-quaternary model, since producing, refining, transporing, and consuming resources is something that is a constant regardless of political and social structure (although the specifics of those may change). The roles in the list all operate outside the lifecycle of the distribution of resources, though they act to exert change on that lifecycle. The way a practical revolution operates isn't by substituting itself for every social structure at once, it's by building the most minimal parallel structures that it can while still operating independently, growing those as it itself grows.
+
+Finalized roles:
+
+- Fighter (black)
+- Medic (red)
+- Supporter (magenta/pink): Nurse, Caregiver, Friend, Lover
+- Intel Operator (purple): Spy, Researcher, Reader
+- Interpreter (blue): Translator, Guide
+- Organizer (light blue)
+- Comms Operator (cyan)
+- Gardener (green): Farmer, Hunter, Fisher
+- Liaison (lime): Representative, Diplomat, Lawyer
+- Driver (yellow)
+- Host (tan): Squatter
+- Supplier (brown): Maker, Crafter, Stockpiler
+- Funder (l. gray): Sponsor
+- Hacker (d. gray): Mechanic, Inventor, Engineer
+- Inspirer (rainbow): Writer, Artist, Musician, Public Figure
+
+Role badges:
+
+- Fighter: black, AK-47
+- Medic: red, cross
+- Supporter: magenta, heart
+- Intel Operator: purple, book
+- Interpreter: blue, globe
+- Organizer: light blue, TODO
+- Comms Operator: cyan, morse code tapper w/ morse under it
+- Gardener: green, leaf
+- Liaison: neon green, handshake
+- Driver: yellow, semi truck (front half)
+- Host: tan, house
+- Supplier: brown, cardboard box
+- Funder: light gray, dollar sign (maybe in coin?)
+- Hacker: dark gray, wrench
+- Inspirer: rainbow, paintbrush
