@@ -60,7 +60,7 @@ Role badges:
 - Supporter: magenta, heart
 - Intel Operator: purple, book
 - Interpreter: blue, globe
-- Organizer: light blue, TODO
+- Organizer: light blue, megaphone
 - Comms Operator: cyan, morse code tapper w/ morse under it
 - Gardener: green, leaf
 - Liaison: neon green, handshake

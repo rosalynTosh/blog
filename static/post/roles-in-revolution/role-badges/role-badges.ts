@@ -15,7 +15,7 @@ function get_canvas_by_id(id: string): HTMLCanvasElement {
 }
 
 type BadgeCallbackFn = (ctx: CanvasRenderingContext2D, size: number) => undefined;
-const BADGE_SIZE = 80;
+const BADGE_SIZE = 160;
 
 function draw_role_badge(canvas_id: string, callback_fn: BadgeCallbackFn) {
     const canvas = get_canvas_by_id(canvas_id);
@@ -206,19 +206,21 @@ function fill_supporter_icon(ctx: CanvasRenderingContext2D) {
 function fill_intel_icon(ctx: CanvasRenderingContext2D) {
     ctx.translate(-0.09375, -0.09375);
     ctx.scale(1 / 1.1875, 1 / 1.1875);
-    ctx.rotate(Math.PI * 0.0625);
+    ctx.scale(1.0625, 1);
+    ctx.translate(0, 0.0625);
+    // ctx.rotate(Math.PI / 16);
 
     ctx.beginPath();
-    ctx.moveTo(-0.5625, -1);
+    ctx.moveTo(-0.5, -1);
     ctx.lineTo(0.75, -1);
     ctx.lineTo(0.75, 1);
-    ctx.lineTo(-0.5625, 1);
-    ctx.lineTo(-0.5625, -1);
-    ctx.moveTo(-0.375, -0.625);
-    ctx.lineTo(-0.375, -0.125);
-    ctx.lineTo(0.5, -0.125);
-    ctx.lineTo(0.5, -0.625);
-    ctx.lineTo(-0.375, -0.625);
+    ctx.lineTo(-0.5, 1);
+    ctx.lineTo(-0.5, -1);
+    ctx.moveTo(-0.34375, -0.625);
+    ctx.lineTo(-0.34375, -0.125);
+    ctx.lineTo(0.53125, -0.125);
+    ctx.lineTo(0.53125, -0.625);
+    ctx.lineTo(-0.34375, -0.625);
     ctx.fill();
 
     ctx.beginPath();
@@ -236,6 +238,135 @@ function fill_intel_icon(ctx: CanvasRenderingContext2D) {
     ctx.lineTo(0.9375, -0.875);
     ctx.lineTo(0.9375, 1.1875);
     ctx.lineTo(-0.625, 1.1875);
+    ctx.closePath();
+    ctx.fill();
+}
+
+function fill_interpreter_icon(ctx: CanvasRenderingContext2D) {
+    ctx.beginPath();
+    ctx.arc(0, 0, 1, 0, Math.PI * 2, false);
+    ctx.arc(0, 0, 0.875, 0, Math.PI * 2, true);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.0625, -0.9375);
+    ctx.lineTo(0.0625, -0.9375);
+    ctx.lineTo(0.0625, 0.9375);
+    ctx.lineTo(-0.0625, 0.9375);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.9375, -0.0625);
+    ctx.lineTo(-0.9375, 0.0625);
+    ctx.lineTo(0.9375, 0.0625);
+    ctx.lineTo(0.9375, -0.0625);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.9375 * Math.sqrt(1 - 0.5625 ** 2), -0.5625);
+    ctx.lineTo(-0.9375 * Math.sqrt(1 - 0.4375 ** 2), -0.4375);
+    ctx.lineTo(0.9375 * Math.sqrt(1 - 0.4375 ** 2), -0.4375);
+    ctx.lineTo(0.9375 * Math.sqrt(1 - 0.5625 ** 2), -0.5625);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.9375 * Math.sqrt(1 - 0.5625 ** 2), 0.5625);
+    ctx.lineTo(-0.9375 * Math.sqrt(1 - 0.4375 ** 2), 0.4375);
+    ctx.lineTo(0.9375 * Math.sqrt(1 - 0.4375 ** 2), 0.4375);
+    ctx.lineTo(0.9375 * Math.sqrt(1 - 0.5625 ** 2), 0.5625);
+    ctx.closePath();
+    ctx.fill();
+
+    const rm = 1.25;
+
+    ctx.beginPath();
+    ctx.arc(-0.5625 + rm, 0, rm, Math.PI - Math.asin(-1 / rm), Math.PI - Math.asin(1 / rm), true);
+    ctx.arc(-0.4375 + rm, 0, rm, Math.PI - Math.asin(1 / rm), Math.PI - Math.asin(-1 / rm), false);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(0.5625 - rm, 0, rm, Math.asin(-1 / rm), Math.asin(1 / rm), false);
+    ctx.arc(0.4375 - rm, 0, rm, Math.asin(1 / rm), Math.asin(-1 / rm), true);
+    ctx.fill();
+}
+
+function fill_organizer_icon(ctx: CanvasRenderingContext2D) {
+    ctx.rotate(-Math.PI / 6);
+    ctx.translate(0, -0.0625);
+
+    ctx.beginPath();
+    ctx.moveTo(-1, -0.25);
+    ctx.lineTo(-0.3125, -0.25);
+    ctx.lineTo(-0.3125, 0.25);
+    ctx.lineTo(-1, 0.25);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.25, -0.25);
+    // ctx.lineTo(0.3125, -0.4375);
+    ctx.lineTo(0.875, -0.625);
+    ctx.lineTo(0.875, 0.625);
+    // ctx.lineTo(0.3125, 0.4375);
+    ctx.lineTo(-0.25, 0.25);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(0.9375, -0.125);
+    ctx.lineTo(1.125, -0.09375);
+    ctx.lineTo(1.125, 0.09375);
+    ctx.lineTo(0.9375, 0.125);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-0.6875, 0.3125);
+    ctx.lineTo(-0.4375, 0.3125);
+    ctx.lineTo(-0.5, 0.75);
+    ctx.lineTo(-0.75, 0.75);
+    ctx.closePath();
+    ctx.fill();
+}
+
+function fill_comms_icon(ctx: CanvasRenderingContext2D) {
+    ctx.rotate(Math.PI / 4);
+
+    ctx.beginPath();
+    ctx.moveTo(-0.1875, -0.75);
+    ctx.lineTo(0.1875, -0.75);
+    ctx.lineTo(0.1875, 0.5);
+    ctx.lineTo(-0.1875, 0.5);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(-1.25, -0.25);
+    ctx.lineTo(-0.3125, -0.25);
+    ctx.lineTo(-0.3125, 0.25);
+    ctx.lineTo(-1.25, 0.25);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(1.25, -0.25);
+    ctx.lineTo(0.3125, -0.25);
+    ctx.lineTo(0.3125, 0.25);
+    ctx.lineTo(1.25, 0.25);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(0, 0.625);
+    ctx.lineTo(0.1875, 0.625);
+    ctx.lineTo(0.375, 0.75);
+    ctx.lineTo(0.5, 0.9375);
+    ctx.lineTo(-0.5, 0.9375);
+    ctx.lineTo(-0.375, 0.75);
+    ctx.lineTo(-0.1875, 0.625);
     ctx.closePath();
     ctx.fill();
 }
@@ -261,18 +392,30 @@ const badges: { [canvas_id: string]: BadgeCallbackFn } = {
     "intel-operator": (ctx, size) => {
         fill_badge(ctx, size, ...badge_fill_colors(270, 87.5, 1.25));
 
-        set_icon_fill_style_and_scale(ctx, size, 0.8125);
+        set_icon_fill_style_and_scale(ctx, size, 0.875);
         fill_intel_icon(ctx);
         ctx.restore();
     },
     "interpreter": (ctx, size) => {
-        fill_badge(ctx, size, ...badge_fill_colors(245, 75, 1.25));
+        fill_badge(ctx, size, ...badge_fill_colors(245, 68.75, 1.25));
+
+        set_icon_fill_style_and_scale(ctx, size, 0.8125);
+        fill_interpreter_icon(ctx);
+        ctx.restore();
     },
     "organizer": (ctx, size) => {
-        fill_badge(ctx, size, ...badge_fill_colors(215, 87.5, 1.5));
+        fill_badge(ctx, size, ...badge_fill_colors(215, 87.5, 1.375));
+
+        set_icon_fill_style_and_scale(ctx, size, 0.875);
+        fill_organizer_icon(ctx);
+        ctx.restore();
     },
     "comms-operator": (ctx, size) => {
-        fill_badge(ctx, size, ...badge_fill_colors(185, 87.5, 1.75));
+        fill_badge(ctx, size, ...badge_fill_colors(185, 100, 1.75));
+
+        set_icon_fill_style_and_scale(ctx, size, 0.875);
+        fill_comms_icon(ctx);
+        ctx.restore();
     },
     "gardener": (ctx, size) => {
         fill_badge(ctx, size, ...badge_fill_colors(120, 87.5, 1.5));
